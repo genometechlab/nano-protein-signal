@@ -1,12 +1,12 @@
 # nano-protein-signal
 
 A computational framework for analyzing nanopore ionic current signals from protein translocation.
+https://doi.org/10.1186/s12859-026-06789-2
 
 ## Overview
 
-This repository contains the analysis code for *A strategy for ionic current analysis of nanopore protein readouts*. The method was developed on the PASTOR constructs of Motone et al. (2024) [1], which are translocated through a nanopore by the ClpX motor. The code covers denoising, variable-region boundary assignment, change-point segmentation, segment feature extraction, DTW barycenter templates, LSTM classification and profile-HMM modeling.
+This repository contains the analysis code for *A strategy for ionic current analysis of nanopore protein readouts*. The method was developed on the PASTOR constructs of Motone et al. (2024) [1], which are translocated through a nanopore by the ClpX motor. The code covers denoising, variable-region boundary assignment, change-point segmentation, segment feature extraction, DTW barycenter templates, BI-LSTM amino acid classification and profile-HMM modeling.
 
-The repository is a collection of analyses rather than a standalone software package. Each step lives in its own directory.
 
 ## Installation
 
@@ -131,7 +131,7 @@ uv run pytest preprocessing/nanoclean/test preprocessing/nano_extract/test
 
 If you use this code, please cite:
 
-> Stein AJ, Ghohabi Esfahani N, Akeson S, Daneshvar Kakhaki P, Kontogiorgos-Heintz D, Nivala J, Jain M. A strategy for ionic current analysis of nanopore protein readouts. *BMC Bioinformatics* (2026).
+> Stein AJ, Ghohabi Esfahani N, Akeson S, Daneshvar Kakhaki P, Kontogiorgos-Heintz D, Nivala J, Jain M. A strategy for ionic current analysis of nanopore protein readouts. *BMC Bioinformatics* (2026). https://doi.org/10.1186/s12859-026-06789-2 
 
 The PASTOR data:
 
